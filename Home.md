@@ -5,3 +5,4 @@ Routing:
 4) What is the functionality of forRoot() and forChild()?
 5) What is the difference between forRoot() and forChild()?
 6) How many forRoot() can be there in an application?
+7) How app modules know feature module paths?
